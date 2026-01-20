@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Maisons modulaires en bois RE2020 - Architecture durable et design premium. Construisez moins. Vivez mieux.">
+    <title>BÂTIR | Maisons Modulaires Bois RE2020</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Sound Toggle -->
+    <button class="sound-toggle" id="soundToggle" aria-label="Activer le son ambiant">
+        <svg class="sound-icon sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+        <svg class="sound-icon sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">BÂTIR</a>
+            <ul class="nav-menu">
+                <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophie</a></li>
+                <li><a href="#technical" data-i18n="nav.construction">Construction</a></li>
+                <li><a href="#comfort" data-i18n="nav.comfort">Confort</a></li>
+                <li><a href="#concept" data-i18n="nav.concept">Concept</a></li>
+                <li><a href="#process" data-i18n="nav.manufacturing">Fabrication</a></li>
+                <li><a href="#projects" data-i18n="nav.projects">Réalisations</a></li>
+                <li><a href="#contact" class="nav-cta" data-i18n="nav.contact">Nous contacter</a></li>
+                <li class="lang-switcher">
+                    <button data-lang="fr" aria-label="Français">🇫🇷</button>
+                    <button data-lang="en" aria-label="English">🇬🇧</button>
+                    <button data-lang="es" aria-label="Español">🇪🇸</button>
+                    <button data-lang="pt" aria-label="Português">🇵🇹</button>
+                </li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <img src="assets/images/norgeshus_style_house.png" alt="Maison modulaire enduit blanc style Norgeshus"
+                class="hero-image sound-trigger" data-sound="music" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle reveal" data-i18n="hero.subtitle">Architecture modulaire bois · Eurocode 5 · RE2020
+            </p>
+            <h1 class="hero-title reveal">
+                <span data-i18n="hero.title.1">Construisez moins.</span>
+                <span data-i18n="hero.title.2">Vivez mieux.</span>
+            </h1>
+            <p class="hero-tagline reveal" data-i18n="hero.tagline">Structures bois certifiées, finitions haut de gamme.
+                Enduit blanc et
+                intérieurs sur-mesure.</p>
+            <a href="#philosophy" class="hero-scroll reveal">
+                <span data-i18n="hero.discover">Découvrir</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 5v14M5 12l7 7 7-7" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="section philosophy" id="philosophy">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-content">
+                    <span class="section-label reveal" data-i18n="philo.label">Notre philosophie</span>
+                    <h2 class="section-title reveal" data-i18n="philo.title">L'architecture au service de la vie</h2>
+                    <p class="section-text reveal" data-i18n="philo.text.1">
+                        Le bois est un matériau vivant qui stocke le CO₂ et respire avec vous.
+                        Nos structures en ossature bois C24 45×145mm offrent une excellente résistance mécanique
+                        (flexion 24 MPa) avec un poids minimal.
+                    </p>
+                    <p class="section-text reveal" data-i18n="philo.text.2">
+                        Certifiées Eurocode 5 et RE2020, nos maisons modulaires combinent l'excellence technique
+                        du système hs4all et le confort de vie. Finitions premium : <strong>enduit blanc
+                            minéral</strong> en extérieur,
+                        <strong>peinture sur-mesure</strong> en intérieur.
+                    </p>
+                    <div class="stats reveal">
+                        <div class="stat">
+                            <span class="stat-value" data-i18n="philo.stat.1.val">15t</span>
+                            <span class="stat-label" data-i18n="philo.stat.1.label">CO₂ stocké par maison (puits de
+                                carbone)</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" data-i18n="philo.stat.2.val">R30</span>
+                            <span class="stat-label" data-i18n="philo.stat.2.label">Résistance au feu certifiée Eurocode
+                                5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="split-image reveal">
+                    <img src="assets/images/interior_white_painted.png"
+                        alt="Intérieur murs peints et poutres bois apparentes" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Construction Section -->
+    <section class="section technical" id="technical">
+        <div class="container">
+            <div class="technical-header">
+                <span class="section-label reveal" data-i18n="tech.label">Construction bois certifiée</span>
+                <h2 class="section-title section-title--large reveal" data-i18n="tech.title">
+                    Excellence technique selon l'Eurocode 5
+                </h2>
+                <p class="section-intro reveal" data-i18n="tech.intro">
+                    Nos structures sont dimensionnées selon les normes européennes EN 1995-1-1,
+                    garantissant sécurité et durabilité pour des générations.
+                </p>
+            </div>
+
+            <div class="technical-grid">
+                <div class="technical-card reveal">
+                    <div class="technical-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="8" width="32" height="32" rx="2" />
+                            <path d="M8 20h32M20 8v32" />
+                        </svg>
+                    </div>
+                    <h3 class="technical-title">Ossature C24 45×145mm</h3>
+                    <p class="technical-desc">Bois massif classe C24 (EN 338). Flexion 24 MPa, module
+                        d'élasticité 11 GPa. Structure légère et performante.</p>
+                </div>
+                <div class="technical-card reveal">
+                    <div class="technical-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="4" y="4" width="40" height="40" rx="2" />
+                            <path d="M4 16h40M4 28h40M16 4v40M28 4v40" />
+                        </svg>
+                    </div>
+                    <h3 class="technical-title">Panneaux OSB</h3>
+                    <p class="technical-desc">Contreventement et planchers. Excellente stabilité dimensionnelle et
+                        résistance mécanique.</p>
+                </div>
+                <div class="technical-card reveal">
+                    <div class="technical-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 40V8M24 40V8M36 40V8" />
+                            <path d="M8 16h32M8 32h32" />
+                        </svg>
+                    </div>
+                    <h3 class="technical-title">Connecteurs Simpson Strong-Tie</h3>
+                    <p class="technical-desc">Sabots SAE, équerres renforcées, vis SSH. Assemblages conformes
+                        à l'Eurocode 5, théorie de Johansen.</p>
+                </div>
+                <div class="technical-card reveal">
+                    <div class="technical-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="24" cy="24" r="16" />
+                            <path d="M24 14v10l6 6" />
+                        </svg>
+                    </div>
+                    <h3 class="technical-title">Résistance au feu</h3>
+                    <p class="technical-desc">Carbonisation contrôlée (0,7 mm/min). Certification R30 avec
+                        pointes CNA 4,0×75.</p>
+                </div>
+            </div>
+
+            <div class="finishes-banner reveal">
+                <div class="finishes-content">
+                    <h3 class="finishes-title">Finitions premium</h3>
+                    <div class="finishes-grid">
+                        <div class="finish-item">
+                            <span class="finish-icon">🏛️</span>
+                            <div class="finish-info">
+                                <strong>Extérieur</strong>
+                                <span>Enduit blanc minéral respirant</span>
+                            </div>
+                        </div>
+                        <div class="finish-item">
+                            <span class="finish-icon">🎨</span>
+                            <div class="finish-info">
+                                <strong>Intérieur</strong>
+                                <span>Peinture sur-mesure, poutres apparentes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waterproofing & Comfort Section (Rain Experience) -->
+    <section class="section comfort" id="comfort">
+        <div class="comfort-background">
+            <img src="assets/images/project_twilight_1768813364874.png" alt="Maison sous la pluie"
+                class="comfort-image sound-trigger" data-sound="rain">
+            <div class="rain-overlay" id="rainContainer"></div>
+            <div class="comfort-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="comfort-content reveal">
+                <span class="section-label section-label--light" data-i18n="comfort.label">Protection Absolue</span>
+                <h2 class="section-title section-title--light" data-i18n="comfort.title">Il pleut dehors.<br>Le silence
+                    règne dedans.</h2>
+                <p class="section-text section-text--light" data-i18n="comfort.text">
+                    Une étanchéité sans faille grâce à notre double système de toiture.
+                    La membrane EPDM garantie 50 ans assure l'imperméabilité, tandis que la végétalisation
+                    absorbe le bruit d'impact de la pluie et régule les eaux pluviales.
+                </p>
+                <div class="comfort-features">
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🛡️</span>
+                        <span>Membrane EPDM</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🌿</span>
+                        <span>Toiture Végétalisée</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🔇</span>
+                        <span>Silence Phonique</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seaside Section (Durability) -->
+    <section class="section seaside" id="seaside">
+        <div class="seaside-background">
+            <img src="assets/images/norgeshus_style_house.png" alt="Maison bord de mer"
+                class="seaside-image sound-trigger" data-sound="ocean">
+            <div class="seaside-overlay"></div>
+        </div>
+        <div class="container margin-top-large">
+            <div class="comfort-content reveal">
+                <span class="section-label" data-i18n="seaside.label">Durabilité Extrême</span>
+                <h2 class="section-title" data-i18n="seaside.title">Face à l'océan, <br>le bois résiste mieux.</h2>
+                <p class="section-text" data-i18n="seaside.text">
+                    Contrairement aux idées reçues, le bois ne subit pas la corrosion saline qui attaque le béton et
+                    le métal. Traitée Classe 4, notre ossature C24 défie les embruns pour des décennies.
+                </p>
+                <div class="comfort-features">
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🌊</span>
+                        <span>0% Corrosion</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🏗️</span>
+                        <span>Garantie 40 ans+</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🧬</span>
+                        <span>Traitement Coeur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waterfall Section (Acoustic) -->
+    <section class="section waterfall" id="waterfall">
+        <div class="waterfall-background">
+            <img src="assets/images/hero_house_1768813178264.png" alt="Maison cascade forêt"
+                class="waterfall-image sound-trigger" data-sound="waterfall">
+            <div class="waterfall-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="comfort-content reveal">
+                <span class="section-label section-label--light" data-i18n="waterfall.label">Silence Absolu</span>
+                <h2 class="section-title section-title--light" data-i18n="waterfall.title">Le calme au coeur<br>du
+                    tumulte.</h2>
+                <p class="section-text section-text--light" data-i18n="waterfall.text">
+                    L'isolation en laine de bois offre une performance acoustique exceptionnelle (absorption αw ≈ 0.90).
+                    Même à côté d'une cascade, votre intérieur reste un sanctuaire de paix.
+                </p>
+                <div class="comfort-features">
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🔇</span>
+                        <span>Absorption 0.90</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🪵</span>
+                        <span>Laine de bois</span>
+                    </div>
+                    <div class="comfort-item">
+                        <span class="comfort-icon">🧘</span>
+                        <span>Bien-être</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section class="section concept" id="concept">
+        <div class="container">
+            <div class="concept-header">
+                <span class="section-label reveal" data-i18n="concept.label">Le concept modulaire</span>
+                <h2 class="section-title section-title--large reveal" data-i18n="concept.title">
+                    Une maison qui s'adapte à votre vie
+                </h2>
+                <p class="section-intro reveal" data-i18n="concept.intro">
+                    Chaque module est conçu comme une pièce de précision. Assemblés ensemble,
+                    ils forment un tout harmonieux qui peut évoluer au fil du temps.
+                </p>
+            </div>
+
+            <div class="concept-visual reveal">
+                <img src="assets/images/modular_diagram_1768813252003.png" alt="Schéma éclaté modules maison"
+                    class="concept-diagram sound-trigger" data-sound="click" loading="lazy">
+            </div>
+
+            <div class="modules-grid">
+                <div class="module-card reveal">
+                    <div class="module-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="24" width="32" height="16" rx="2" />
+                            <path d="M12 24V12a4 4 0 014-4h16a4 4 0 014 4v12" />
+                        </svg>
+                    </div>
+                    <h3 class="module-title">Module Fondation</h3>
+                    <p class="module-desc">Base technique intégrant tous les réseaux et l'isolation thermique haute
+                        performance.</p>
+                </div>
+                <div class="module-card reveal">
+                    <div class="module-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="4" y="12" width="40" height="28" rx="2" />
+                            <rect x="16" y="24" width="8" height="16" />
+                            <rect x="28" y="16" width="12" height="8" rx="1" />
+                        </svg>
+                    </div>
+                    <h3 class="module-title">Module Habitat</h3>
+                    <p class="module-desc">Espaces de vie configurables : salon, cuisine, chambres. Hauteur sous plafond
+                        généreuse.</p>
+                </div>
+                <div class="module-card reveal">
+                    <div class="module-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 24L24 8l20 16" />
+                            <path d="M8 22v18a2 2 0 002 2h28a2 2 0 002-2V22" />
+                        </svg>
+                    </div>
+                    <h3 class="module-title">Module Toiture</h3>
+                    <p class="module-desc">Couverture végétalisée ou panneaux solaires intégrés. Étanchéité garantie 30
+                        ans.</p>
+                </div>
+                <div class="module-card reveal">
+                    <div class="module-icon">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="8" width="14" height="32" rx="2" />
+                            <rect x="26" y="8" width="14" height="32" rx="2" />
+                            <path d="M22 24h4" />
+                        </svg>
+                    </div>
+                    <h3 class="module-title">Module Extension</h3>
+                    <p class="module-desc">Ajoutez de l'espace quand vous en avez besoin. Connexion transparente
+                        garantie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="process-header">
+                <span class="section-label reveal" data-i18n="process.label">Notre savoir-faire</span>
+                <h2 class="section-title section-title--large reveal" data-i18n="process.title">
+                    Précision artisanale, qualité industrielle
+                </h2>
+            </div>
+
+            <div class="process-image-full reveal">
+                <img src="assets/images/manufacturing_1768813284921.png" alt="Atelier de fabrication modules bois"
+                    class="sound-trigger" data-sound="workshop" loading="lazy">
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <span class="step-number">01</span>
+                    <h3 class="step-title">Conception sur-mesure</h3>
+                    <p class="step-desc">Nos architectes dessinent votre maison en collaboration étroite avec vous.
+                        Chaque détail compte.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-number">02</span>
+                    <h3 class="step-title">Fabrication en atelier</h3>
+                    <p class="step-desc">Les modules sont assemblés dans notre atelier climatisé. Qualité constante,
+                        aucun retard météo.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-number">03</span>
+                    <h3 class="step-title">Livraison et montage</h3>
+                    <p class="step-desc">Installation sur site en quelques jours seulement. Votre maison prête à vivre
+                        en un temps record.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-number">04</span>
+                    <h3 class="step-title">Accompagnement durable</h3>
+                    <p class="step-desc">Garantie décennale et suivi personnalisé. Nous restons à vos côtés pour toute
+                        la vie de votre maison.</p>
+                </div>
+            </div>
+
+            <div class="sustainability reveal">
+                <div class="sustainability-content">
+                    <h3 class="sustainability-title">Engagés pour demain</h3>
+                    <p class="sustainability-text">
+                        Chaque maison BÂTIR stocke en moyenne 15 tonnes de CO₂. Notre bois provient
+                        exclusivement de forêts françaises gérées durablement. Zéro déchet de chantier.
+                    </p>
+                </div>
+                <div class="sustainability-badges">
+                    <div class="badge">
+                        <span class="badge-icon">🌲</span>
+                        <span class="badge-text">Bois PEFC</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">🏠</span>
+                        <span class="badge-text">RE2020</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">♻️</span>
+                        <span class="badge-text">Zéro déchet</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="projects-header">
+                <span class="section-label reveal" data-i18n="projects.label">Nos réalisations</span>
+                <h2 class="section-title section-title--large reveal" data-i18n="projects.title">
+                    Des maisons qui racontent des histoires
+                </h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card project-card--large reveal">
+                    <img src="assets/images/project_aerial_1768813325286.png" alt="Maison lac forêt vue aérienne"
+                        class="sound-trigger" data-sound="birds_1" loading="lazy">
+                    <div class="project-info">
+                        <h3 class="project-title">Résidence du Lac</h3>
+                        <p class="project-location">Annecy, France</p>
+                        <span class="project-specs">145 m² · 4 modules · 2024</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <img src="assets/images/project_twilight_1768813364874.png" alt="Maison crépuscule montagne"
+                        class="sound-trigger" data-sound="birds_2" loading="lazy">
+                    <div class="project-info">
+                        <h3 class="project-title">Chalet Horizon</h3>
+                        <p class="project-location">Chamonix, France</p>
+                        <span class="project-specs">180 m² · 5 modules · 2024</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <img src="assets/images/hero_house_1768813178264.png" alt="Maison forêt pins" class="sound-trigger"
+                        data-sound="birds_3" loading="lazy">
+                    <div class="project-info">
+                        <h3 class="project-title">Refuge des Pins</h3>
+                        <p class="project-location">Arcachon, France</p>
+                        <span class="project-specs">95 m² · 3 modules · 2023</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-cta reveal">
+                <a href="#contact" class="btn btn--outline">Voir tous les projets</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-content">
+                    <span class="section-label reveal" data-i18n="contact.label">Construisons ensemble</span>
+                    <h2 class="section-title reveal" data-i18n="contact.title">Prêt à imaginer votre maison ?</h2>
+                    <p class="section-text reveal" data-i18n="contact.text">
+                        Chaque projet commence par une conversation. Parlez-nous de votre vision,
+                        de votre terrain, de vos rêves. Nous vous accompagnons de l'idée à la réalité.
+                    </p>
+                    <div class="contact-info reveal">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:contact@batir.fr">contact@batir.fr</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Téléphone</span>
+                            <a href="tel:+33140000000">+33 1 40 00 00 00</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Atelier</span>
+                            <address>12 rue des Chênes<br>74000 Annecy, France</address>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-i18n="contact.form.name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="contact.form.email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project" data-i18n="contact.form.project">Votre projet</label>
+                        <select id="project" name="project">
+                            <option value="">Sélectionnez...</option>
+                            <option value="new">Construction neuve</option>
+                            <option value="extension">Extension modulaire</option>
+                            <option value="info">Demande d'information</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="contact.form.message">Message</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Décrivez votre projet, votre terrain, vos envies..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary" data-i18n="contact.form.send">Envoyer ma
+                        demande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">BÂTIR</span>
+                    <p class="footer-tagline" data-i18n="footer.tagline">Construisez moins. Vivez mieux.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#philosophy" data-i18n="nav.philosophy">Philosophie</a></li>
+                            <li><a href="#concept" data-i18n="nav.concept">Concept</a></li>
+                            <li><a href="#process" data-i18n="nav.manufacturing">Fabrication</a></li>
+                            <li><a href="#projects" data-i18n="nav.projects">Réalisations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Légal</h4>
+                        <ul>
+                            <li><a href="#">Mentions légales</a></li>
+                            <li><a href="#">Politique de confidentialité</a></li>
+                            <li><a href="#">CGV</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suivez-nous</h4>
+                        <ul>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">LinkedIn</a></li>
+                            <li><a href="#">Pinterest</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BÂTIR. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/SoundSystem.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

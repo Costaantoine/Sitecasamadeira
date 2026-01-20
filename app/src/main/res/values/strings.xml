@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Magic Corrector</string>
+    <string name="accessibility_service_description">This service puts a magic button over WhatsApp to correct your text.</string>
+    <string name="welcome_message">Welcome to Magic Corrector! Please enable the Accessibility Service to start.</string>
+    <string name="go_to_settings">Go to Settings</string>
+</resources>
