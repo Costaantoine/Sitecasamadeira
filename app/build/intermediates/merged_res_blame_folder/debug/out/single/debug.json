@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.magiccorrector.app-merged_res-4:/xml_accessibility_service_config.xml.flat",
+        "source": "com.example.magiccorrector.app-main-6:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.example.magiccorrector.app-merged_res-4:/layout_layout_floating_button.xml.flat",
+        "source": "com.example.magiccorrector.app-main-6:/layout/layout_floating_button.xml"
+    }
+]

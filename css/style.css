@@ -791,6 +791,7 @@ address {
     color: var(--color-charcoal);
     background-color: #1a1a1a;
     overflow: hidden;
+    margin: 0 !important;
 }
 
 .comfort-background {
@@ -1631,8 +1632,9 @@ address {
     /* Dark text on bright background */
     overflow: hidden;
     background-color: #1a1a1a;
-    margin-top: -1px;
-    /* Fix sub-pixel white gap */
+    margin: 0 !important;
+    margin-top: -2px !important;
+    /* Force overlap to hide gap */
 }
 
 .seaside-background {
@@ -1677,8 +1679,9 @@ address {
     color: var(--text-light);
     overflow: hidden;
     background-color: #1a1a1a;
-    margin-top: -1px;
-    /* Fix sub-pixel white gap */
+    margin: 0 !important;
+    margin-top: -2px !important;
+    /* Force overlap to hide gap */
 }
 
 .waterfall-background {

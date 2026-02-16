@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+id floating_button
+layout layout_floating_button
+string accessibility_service_description
+string app_name
+string go_to_settings
+string welcome_message
+xml accessibility_service_config
